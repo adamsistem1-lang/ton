@@ -73,13 +73,10 @@ Self-check report: /home/user/ton/self-check-uaf.md
 - Affected files/functions: present
 - Attack prerequisites: present
 - Trigger conditions: present
-- Reproduction steps: n/a
 - Expected result: present
 - Actual result: present
-- Proof of concept or evidence: n/a
 - Security impact: present
 - Suggested remediation: present
-- Environment details: n/a
 
 ## Common Error Scan
 
